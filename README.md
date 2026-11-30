@@ -9,6 +9,6 @@ I mainly build **mobile apps with Flutter**, and I also work with Java and C++/Q
 **Other:** Java, C++ / Qt (QML), Git & GitHub Actions
 
 ### 📌 Featured Projects
-- **AgroBudget**: A Flutter app that helps farmers track their fields, expenses and harvests (graduation project)
+- **[AgroAsistan](https://github.com/semihkn0/agro-asistan)**: An AI-assisted profit & cost tracking app for farmers with blockchain-based farm-to-shelf traceability (Flutter, Firebase, Polygon) — graduation project
 - **[bildirim-sistemi](https://github.com/semihkn0/bildirim-sistemi)**: A Java notification system (Email, SMS, Push) built with 5 design patterns
 - **EncryptionDecryptionApp**: An AES-based file encryption desktop app with a Qt/QML interface
