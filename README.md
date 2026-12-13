@@ -1,14 +1,46 @@
-# Hi, I'm Semih 👋
+# Hi, I'm Semih Kaan Çiler
 
-I'm a final-year **Software Engineering** student at Konya Technical University (KTÜN), Turkey.
-I mainly build **mobile apps with Flutter**, and I also work with Java and C++/Qt.
+**Software Engineering Student | Former R&D Software Intern at TEI**
 
-### 🛠 Tech Stack
-**Mobile:** Flutter, Dart  
-**Data:** SQLite (sqflite), Firebase  
-**Other:** Java, C++ / Qt (QML), Git & GitHub Actions
+Final-year Software Engineering student at Konya Technical University, Türkiye. Interested in mobile and desktop application development, software architecture, and secure software systems.
 
-### 📌 Featured Projects
-- **[AgroAsistan](https://github.com/semihkn0/agro-asistan)**: An AI-assisted profit & cost tracking app for farmers with blockchain-based farm-to-shelf traceability (Flutter, Firebase, Polygon) — graduation project
-- **[bildirim-sistemi](https://github.com/semihkn0/bildirim-sistemi)**: A Java notification system (Email, SMS, Push) built with 5 design patterns
-- **EncryptionDecryptionApp**: An AES-based file encryption desktop app with a Qt/QML interface
+## Experience
+
+**TEI – TUSAŞ Engine Industries**  
+R&D Software Intern · August – September 2025
+
+Developed an AES-based file encryption application using Qt 6, QML and C++.
+
+## Featured projects
+
+### AgroAsistan
+
+Graduation project focused on agricultural cost management, AI-assisted decision support and blockchain-based product traceability.
+
+**Technologies:** Flutter, Dart, SQLite, Firebase, Solidity, Gemini
+
+*Private repository · Graduation project*
+
+### [EncryptionDecryptionApp](https://github.com/semihkn0/EncryptionDecryptionApp)
+
+Desktop file encryption application featuring password-based key derivation, integrity verification and background file processing.
+
+**Technologies:** C++, Qt 6, QML, AES, PBKDF2, HMAC
+
+### [Notification System](https://github.com/semihkn0/bildirim-sistemi)
+
+Java notification system demonstrating five object-oriented design patterns.
+
+**Technologies:** Java, OOP, Design Patterns, GitHub Actions
+
+## Technical background
+
+- **Application development:** Flutter, Dart, Qt, QML
+- **Programming:** C, Java, Python
+- **Databases:** SQL, SQLite, Firebase
+- **Software engineering:** OOP, Design Patterns, Data Structures
+- **Tools:** Git, GitHub, Android Studio, VS Code
+
+## Contact
+
+[semihkaanciler@gmail.com](mailto:semihkaanciler@gmail.com)
