@@ -13,7 +13,7 @@ Developed an AES-based file encryption application using Qt 6, QML and C++.
 
 ## Featured projects
 
-### AgroAsistan
+### [AgroAsistan](https://github.com/semihkn0/agro-asistan-showcase)
 
 Graduation project focused on agricultural cost management, AI-assisted decision support and blockchain-based product traceability.
 
